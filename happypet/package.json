@@ -1,0 +1,14 @@
+{
+  "name": "happypet-ecommerce-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HappyPet - simple front-end e-commerce website for pet products (cats and dogs).",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
+
